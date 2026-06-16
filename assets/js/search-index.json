@@ -1,0 +1,35 @@
+[
+  { "cat": "อาหารสัตว์", "title": "ใบอนุญาตผลิตอาหารสัตว์ควบคุมเฉพาะ", "desc": "อายุ 3 ปี · ค่าธรรมเนียมขั้นสูง 20,000 บาท", "keywords": "ผลิต โรงงาน เครื่องจักร ตันต่อชั่วโมง มาตรา 15 ใบอนุญาต", "url": "pages/feed-license/index.html#license-types" },
+  { "cat": "อาหารสัตว์", "title": "ใบอนุญาตนำเข้าอาหารสัตว์ควบคุมเฉพาะ", "desc": "อายุ 1 ปี", "keywords": "นำเข้า import มาตรา 15 ใบอนุญาต", "url": "pages/feed-license/index.html#license-types" },
+  { "cat": "อาหารสัตว์", "title": "ใบอนุญาตขายอาหารสัตว์ควบคุมเฉพาะ", "desc": "ขายส่ง+ปลีก / ปลีก · ถึงสิ้นปีปฏิทิน", "keywords": "ขาย จำหน่าย ร้าน มาตรา 17 ใบอนุญาต", "url": "pages/feed-license/index.html#license-types" },
+  { "cat": "อาหารสัตว์", "title": "การขึ้นทะเบียนอาหารสัตว์ควบคุมเฉพาะ", "desc": "1 สูตร = 1 ใบสำคัญ · เลขทะเบียน", "keywords": "ขึ้นทะเบียน เลขทะเบียน ใบสำคัญ สูตร มาตรา 36 39", "url": "pages/feed-license/index.html#registration" },
+  { "cat": "อาหารสัตว์", "title": "ค่าธรรมเนียมอาหารสัตว์ (อัตราขั้นสูง vs เก็บจริง)", "desc": "ผลิต 20,000 · นำเข้า 50,000 · ขึ้นทะเบียน 10,000", "keywords": "ค่าธรรมเนียม fee ราคา อัตรา กฎกระทรวง", "url": "pages/feed-license/index.html#fees" },
+  { "cat": "อาหารสัตว์", "title": "อายุใบอนุญาตและการต่ออายุ (ม.24-25)", "desc": "ผลิต 3 ปี · นำเข้า 1 ปี · ต่อภายใน 30 วัน", "keywords": "อายุ ต่ออายุ หมดอายุ มาตรา 24 25", "url": "pages/feed-license/index.html#validity" },
+  { "cat": "อาหารสัตว์", "title": "บทลงโทษอาหารสัตว์ (ม.71-101)", "desc": "ผลิตไม่มีใบอนุญาต จำคุก ≤3 ปี/ปรับ ≤60,000", "keywords": "โทษ จำคุก ปรับ มาตรา 74 75 86 ความผิด", "url": "pages/feed-license/index.html#penalty" },
+  { "cat": "อาหารสัตว์", "title": "คุณสมบัติผู้ขออนุญาต (ม.20)", "desc": "อายุ 20 ปี · ถิ่นที่อยู่ในไทย · มีสถานที่", "keywords": "คุณสมบัติ ผู้ยื่น มาตรา 20 เงื่อนไข", "url": "pages/feed-license/index.html#qualification" },
+  { "cat": "อาหารสัตว์", "title": "เอกสารและช่องทางยื่น (DLD e-Feed)", "desc": "efeed.dld.go.th · กองควบคุมอาหารและยาสัตว์", "keywords": "เอกสาร แบบฟอร์ม ช่องทาง ออนไลน์ efeed มอบอำนาจ", "url": "pages/feed-license/index.html#documents" },
+  { "cat": "อาหารสัตว์", "title": "การส่งออกอาหารสัตว์ (ม.28)", "desc": "ใบรับรองเพื่อการส่งออก", "keywords": "ส่งออก export health certificate มาตรา 28 30", "url": "pages/feed-license/index.html#export" },
+  { "cat": "อาหารสัตว์", "title": "หน่วยงาน: สัตว์บก (ปศุสัตว์) vs สัตว์น้ำ (ประมง)", "desc": "พ.ร.บ.เดียวกัน แบ่งตามชนิดสัตว์", "keywords": "หน่วยงาน กรมปศุสัตว์ กรมประมง สัตว์บก สัตว์น้ำ", "url": "pages/feed-license/index.html#agency" },
+
+  { "cat": "วัตถุอันตราย", "title": "วัตถุอันตราย 4 ชนิด", "desc": "ชนิด 1 แจ้ง · 2 ขึ้นทะเบียน+แจ้ง · 3 ใบอนุญาต · 4 ห้าม", "keywords": "ชนิด ประเภท 1 2 3 4 ควบคุม", "url": "pages/hazardous-substance/index.html#meaning" },
+  { "cat": "วัตถุอันตราย", "title": "วัตถุอันตรายด้านปศุสัตว์ที่กรมปศุสัตว์กำกับ", "desc": "ฆ่าเชื้อในฟาร์ม · ควบคุมแมลง/พาหะ", "keywords": "สาร disinfectant ฆ่าเชื้อ ฟาร์ม โรงฆ่าสัตว์ บัญชี 5", "url": "pages/hazardous-substance/index.html#substances" },
+  { "cat": "วัตถุอันตราย", "title": "แบบฟอร์ม วอ. (ผลิต/นำเข้า/ส่งออก/ครอบครอง)", "desc": "วอ.1/3/5/7/9", "keywords": "แบบฟอร์ม วอ วอ.1 วอ.3 วอ.5 วอ.7 ครอบครอง", "url": "pages/hazardous-substance/index.html#forms" },
+  { "cat": "วัตถุอันตราย", "title": "ค่าธรรมเนียม อายุ และการต่ออายุวัตถุอันตราย", "desc": "อายุถึง 31 ธ.ค. ปีที่ 3 · พรฎ.2564", "keywords": "ค่าธรรมเนียม อายุ ต่ออายุ กฎกระทรวง 2552 พระราชกฤษฎีกา", "url": "pages/hazardous-substance/index.html#fees" },
+  { "cat": "วัตถุอันตราย", "title": "ฐานกฎหมายวัตถุอันตราย (พ.ร.บ.2535)", "desc": "บัญชีรายชื่อวัตถุอันตราย 2556", "keywords": "พระราชบัญญัติ 2535 บัญชี กระทรวงอุตสาหกรรม", "url": "pages/hazardous-substance/index.html#law" },
+
+  { "cat": "เครื่องหมายการค้า", "title": "ประเภทเครื่องหมาย 4 ประเภท", "desc": "การค้า · บริการ · รับรอง · ร่วม", "keywords": "ประเภท เครื่องหมายบริการ รับรอง ร่วม มาตรา 4", "url": "pages/trademark/index.html#types" },
+  { "cat": "เครื่องหมายการค้า", "title": "ลักษณะบ่งเฉพาะ / ต้องห้าม (ม.6-8)", "desc": "อันพึงรับจดทะเบียน", "keywords": "บ่งเฉพาะ ต้องห้าม มาตรา 6 7 8 distinctive", "url": "pages/trademark/index.html#criteria" },
+  { "cat": "เครื่องหมายการค้า", "title": "Nice Classification 45 จำพวก", "desc": "สินค้า 1-34 · บริการ 35-45", "keywords": "จำพวก nice classification class สินค้า บริการ หมวด", "url": "pages/trademark/index.html#nice" },
+  { "cat": "เครื่องหมายการค้า", "title": "ขั้นตอนการจดทะเบียน (7 ขั้น ~1 ปี)", "desc": "ตรวจสอบ 180 วัน · พิจารณา 150 วัน", "keywords": "ขั้นตอน ระยะเวลา จดทะเบียน timeline กระบวนการ", "url": "pages/trademark/index.html#process" },
+  { "cat": "เครื่องหมายการค้า", "title": "การประกาศโฆษณาและคัดค้าน (60 วัน)", "desc": "คัดค้านภายใน 60 วัน (ม.35)", "keywords": "คัดค้าน ประกาศโฆษณา 60 วัน มาตรา 35 opposition", "url": "pages/trademark/index.html#opposition" },
+  { "cat": "เครื่องหมายการค้า", "title": "ค่าธรรมเนียมเครื่องหมายการค้า", "desc": "คำขอ 1,000/อย่าง · จดทะเบียน 600/อย่าง", "keywords": "ค่าธรรมเนียม fee ราคา ก.01 จดทะเบียน", "url": "pages/trademark/index.html#fees" },
+  { "cat": "เครื่องหมายการค้า", "title": "การต่ออายุ (10 ปี / 3 เดือน / +20%)", "desc": "ต่อภายใน 3 เดือนก่อน · เกินมี 6 เดือน +20%", "keywords": "ต่ออายุ 10 ปี มาตรา 53 54 renewal หมดอายุ", "url": "pages/trademark/index.html#renewal" },
+  { "cat": "เครื่องหมายการค้า", "title": "การโอนสิทธิและการอนุญาตให้ใช้สิทธิ", "desc": "Licensing ต้องจดทะเบียน (ม.68)", "keywords": "โอน assignment licensing สัญญาอนุญาต มาตรา 48 68", "url": "pages/trademark/index.html#transfer" },
+  { "cat": "เครื่องหมายการค้า", "title": "การเพิกถอนการจดทะเบียน (ม.61-67)", "desc": "ไม่ใช้จริง / ขัดศีลธรรม", "keywords": "เพิกถอน cancellation มาตรา 61 63 66 67", "url": "pages/trademark/index.html#cancel" },
+  { "cat": "เครื่องหมายการค้า", "title": "บทลงโทษเครื่องหมายการค้า (ม.108-110)", "desc": "ปลอม ≤4 ปี/400,000 · เลียน ≤2 ปี/200,000", "keywords": "โทษ ปลอม เลียน จำคุก ปรับ มาตรา 108 109 110 ละเมิด", "url": "pages/trademark/index.html#penalty" },
+  { "cat": "เครื่องหมายการค้า", "title": "สาเหตุที่ถูกปฏิเสธคำขอ / ข้อผิดพลาด", "desc": "ไม่บ่งเฉพาะ · เหมือนคล้าย · ระบุจำพวกผิด", "keywords": "ปฏิเสธ ข้อผิดพลาด reject mistake ไม่ผ่าน", "url": "pages/trademark/index.html#mistakes" },
+  { "cat": "เครื่องหมายการค้า", "title": "การตรวจค้นก่อนยื่น (Pre-filing search)", "desc": "ชั่วโมงละ 200 บาท", "keywords": "ตรวจค้น สืบค้น search ความซ้ำ ก่อนยื่น", "url": "pages/trademark/index.html#search" },
+
+  { "cat": "ภาพรวม", "title": "ประเด็น Fact-Check สำคัญ", "desc": "อาหารสัตว์น้ำ=ประมง · คัดค้าน 60 วัน", "keywords": "fact check ตรวจสอบ ขัดแย้ง แหล่งอ้างอิง", "url": "index.html#factcheck" },
+  { "cat": "ภาพรวม", "title": "หน้าแรก / ภาพรวมฐานความรู้", "desc": "อาหารสัตว์ · วัตถุอันตราย · เครื่องหมายการค้า", "keywords": "หน้าแรก home ภาพรวม index", "url": "index.html" }
+]

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- แทนที่ mrbeercbclaude-create.github.io/thai-legal-kb ด้วย URL จริงของคุณก่อน deploy -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://mrbeercbclaude-create.github.io/thai-legal-kb/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://mrbeercbclaude-create.github.io/thai-legal-kb/pages/feed-license/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mrbeercbclaude-create.github.io/thai-legal-kb/pages/hazardous-substance/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mrbeercbclaude-create.github.io/thai-legal-kb/pages/trademark/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# แทนที่ด้วย URL จริงของคุณก่อน deploy
+Sitemap: https://mrbeercbclaude-create.github.io/thai-legal-kb/sitemap.xml
